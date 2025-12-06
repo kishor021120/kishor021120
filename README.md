@@ -23,7 +23,7 @@ Frondend Developer
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Kishor?theme=dark&font=Marcellus&ext=contest)
 
-[![kishor's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Kishor007007007&bg_color=000000&color=ffffff&line=51f565&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Kishor's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kishor021120&bg_color=000000&color=ffffff&line=44ff00&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 ## Hi there 👋
 
 <!--
